@@ -1,0 +1,18 @@
+project_name: CellVision AI
+image_size: [224, 224]
+batch_size: 24
+epochs: 18
+fine_tune_epochs: 8
+learning_rate: 0.0003
+fine_tune_learning_rate: 0.00003
+backbone: efficientnetb0
+model_path: artifacts/cellvision_efficientnet.keras
+class_names:
+  - neutrophil
+  - lymphocyte
+  - monocyte
+  - eosinophil
+  - basophil
+  - immature_granulocyte
+  - platelet
+  - erythroblast
